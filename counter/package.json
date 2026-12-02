@@ -1,0 +1,13 @@
+{
+  "name": "counter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static counter page with Vitest + jsdom unit tests",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "jsdom": "^26.0.0",
+    "vitest": "^3.0.0"
+  }
+}
